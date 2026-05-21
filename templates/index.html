@@ -26,8 +26,8 @@
             </div>
             <h2>Drag & Drop your video</h2>
             <p>or click to browse files</p>
-            <input type="file" id="videoFileInput" accept="video/mp4,video/x-m4v,video/*" hidden>
-            <button class="btn btn-primary" onclick="document.getElementById('videoFileInput').click()">Select Video</button>
+            <input type="file" id="videoFileInput" accept="video/mp4,video/x-m4v,video/*" multiple hidden>
+            <button class="btn btn-primary" onclick="document.getElementById('videoFileInput').click()">Select Video(s)</button>
         </div>
 
         <div class="processing-card hidden" id="processingCard">
@@ -36,16 +36,7 @@
             <p id="processingStatus">This may take a few minutes depending on the video length.</p>
         </div>
 
-        <div class="result-card hidden" id="resultCard">
-            <div class="result-header">
-                <h2>Transcription Complete</h2>
-                <a id="downloadBtn" class="btn btn-success" download>Export Markdown</a>
-            </div>
-            <div class="transcript-container">
-                <p id="transcriptText"></p>
-            </div>
-            <button class="btn btn-outline mt-1rem" onclick="resetApp()">Transcribe Another Video</button>
-        </div>
+        <div id="resultsContainer"></div>
     </main>
 
     <script src="/static/script.js"></script>

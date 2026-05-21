@@ -1,9 +1,7 @@
 const uploadCard = document.getElementById('uploadCard');
 const videoFileInput = document.getElementById('videoFileInput');
 const processingCard = document.getElementById('processingCard');
-const resultCard = document.getElementById('resultCard');
-const transcriptText = document.getElementById('transcriptText');
-const downloadBtn = document.getElementById('downloadBtn');
+const resultsContainer = document.getElementById('resultsContainer');
 
 // Drag and drop events
 ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
@@ -29,63 +27,52 @@ videoFileInput.addEventListener('change', handleFileSelect, false);
 function handleDrop(e) {
     const dt = e.dataTransfer;
     const files = dt.files;
-    
     if (files.length > 0) {
-        handleFile(files[0]);
+        handleFiles(files);
     }
 }
 
 function handleFileSelect(e) {
     const files = e.target.files;
     if (files.length > 0) {
-        handleFile(files[0]);
+        handleFiles(files);
     }
 }
 
-function handleFile(file) {
-    // Check if it's a video file
-    if (!file.type.startsWith('video/')) {
-        alert('Please upload a valid video file.');
-        return;
-    }
-
-    uploadVideo(file);
+function handleFiles(fileList) {
+    // Convert FileList to array
+    const filesArray = Array.from(fileList);
+    uploadVideos(filesArray);
 }
 
-async function uploadVideo(file) {
+async function uploadVideos(files) {
     // Show processing UI
     uploadCard.classList.add('hidden');
     processingCard.classList.remove('hidden');
 
     const formData = new FormData();
-    formData.append('file', file);
+    files.forEach(file => {
+        formData.append('files', file);
+    });
 
     try {
         const response = await fetch('/api/transcribe', {
             method: 'POST',
             body: formData
         });
-
         const data = await response.json();
-
-        if (data.error) {
+        if (Array.isArray(data)) {
+            // Show results
+            processingCard.classList.add('hidden');
+            renderResults(data);
+        } else if (data.error) {
             alert('Error during transcription: ' + data.error);
             resetApp();
-            return;
+        } else {
+            // Unexpected shape
+            alert('Unexpected response from server');
+            resetApp();
         }
-
-        // Show results
-        processingCard.classList.add('hidden');
-        resultCard.classList.remove('hidden');
-        
-        // Format text with paragraphs
-        const formattedText = data.transcript.split('\n').join('<br><br>');
-        transcriptText.innerHTML = formattedText;
-        
-        // Setup download link
-        downloadBtn.href = data.export_url;
-        downloadBtn.download = data.filename + '.md';
-
     } catch (error) {
         console.error('Error:', error);
         alert('An error occurred while communicating with the server.');
@@ -93,10 +80,44 @@ async function uploadVideo(file) {
     }
 }
 
+function renderResults(results) {
+    resultsContainer.innerHTML = '';
+    results.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'result-card';
+        const header = document.createElement('div');
+        header.className = 'result-header';
+        const title = document.createElement('h2');
+        title.textContent = `Transcription Complete: ${item.filename}`;
+        const download = document.createElement('a');
+        download.id = `download-${item.filename}`;
+        download.className = 'btn btn-success';
+        download.href = item.export_url;
+        download.download = `${item.filename}.md`;
+        download.textContent = 'Export Markdown';
+        header.appendChild(title);
+        header.appendChild(download);
+        const transcriptDiv = document.createElement('div');
+        transcriptDiv.className = 'transcript-container';
+        const transcriptP = document.createElement('p');
+        transcriptP.id = `transcript-${item.filename}`;
+        // Preserve line breaks
+        transcriptP.innerHTML = item.transcript.split('\n').join('<br><br>');
+        transcriptDiv.appendChild(transcriptP);
+        const resetBtn = document.createElement('button');
+        resetBtn.className = 'btn btn-outline mt-1rem';
+        resetBtn.textContent = 'Transcribe Another Video';
+        resetBtn.onclick = resetApp;
+        card.appendChild(header);
+        card.appendChild(transcriptDiv);
+        card.appendChild(resetBtn);
+        resultsContainer.appendChild(card);
+    });
+}
+
 function resetApp() {
     videoFileInput.value = '';
-    resultCard.classList.add('hidden');
+    resultsContainer.innerHTML = '';
     processingCard.classList.add('hidden');
     uploadCard.classList.remove('hidden');
-    transcriptText.innerHTML = '';
 }
