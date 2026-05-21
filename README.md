@@ -12,35 +12,56 @@ A modern, fast, and OS-independent web application to automatically transcribe v
 - Python 3.9+
 - `ffmpeg` installed on your system (Required for video audio extraction)
 
-### Installing FFmpeg
-- **Windows**: `winget install ffmpeg` (or use a package manager like Chocolatey: `choco install ffmpeg`)
-- **macOS**: `brew install ffmpeg`
-- **Linux (Debian/Ubuntu)**: `sudo apt update && sudo apt install ffmpeg`
+---
 
-## Installation
+## Installation & Setup
 
-1. Clone the repository:
-   ```bash
-   git clone <repository_url>
-   cd <repository_name>
-   ```
+### 1. Clone the Repository
+```bash
+git clone https://github.com/tejasach06/transcribe.git
+cd transcribe
+```
 
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows use: .\venv\Scripts\activate
-   ```
+### 2. Install FFmpeg
+The application requires `ffmpeg` to extract audio from your videos.
+- **Windows**:
+  ```powershell
+  winget install ffmpeg
+  ```
+  *(Alternatively, use Chocolatey: `choco install ffmpeg`)*
+- **macOS**:
+  ```bash
+  brew install ffmpeg
+  ```
+- **Linux (Debian/Ubuntu)**:
+  ```bash
+  sudo apt update && sudo apt install ffmpeg
+  ```
 
-3. Install the dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 3. Create a Virtual Environment & Install Dependencies
+
+**Windows:**
+```powershell
+python -m venv venv
+.\venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**macOS & Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+---
 
 ## Running the Application
 
-Start the FastAPI server using Uvicorn:
+Once your virtual environment is activated and dependencies are installed, start the FastAPI server:
+
 ```bash
 uvicorn app.main:app --reload
 ```
 
-Then open your web browser and navigate to `http://127.0.0.1:8000`.
+Open your web browser and navigate to `http://127.0.0.1:8000`. You can now upload videos and transcribe them seamlessly!
