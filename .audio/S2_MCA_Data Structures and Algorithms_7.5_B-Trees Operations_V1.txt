@@ -1,0 +1,112 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department,
+ Center for Distance and Online Education, Manipal University, Japur and your course
+ Instructor for the course, Data Structures and Algorithm.
+ What happens when your bookshelf gets too full and you want to insert a new book in alphabetical
+ order?
+ Do you throw everything out and start over or do you shift, split and reorganize with
+ a system that stays balanced?
+ That's the kind of problem B-trees are designed to solve in the world of data structures.
+ B-trees are self-balancing multi-base search trees, ideal for managing large data sets
+ that can't fit entirely in memory such as in databases and file systems.
+ At the end of this topic, you will be able to list operations of B-tree, explain the
+ applications of B-tree, few operations which can be do in B-tree, searching insertion of
+ a node, deletion of a node, B-tree is similar to searching in a binary search tree, BST.
+ The process starts from the root and moves downward, checking nodes recursively from top
+ to bottom.
+ We begin at the root node and check if the search key exists in it.
+ At each level, the search algorithm decides which child pointer, subtree, to follow based
+ on the separation values of the current node.
+ The search moves to the left or right child based on whether the search value is smaller
+ or greater than the current node's key.
+ The total number of axes is required to find a key or determine its absence depends on
+ the height of the B-tree.
+ Since B-trees maintain a balanced structure, the height remains small, making search operations
+ efficient.
+ Let's discuss about insertion in B-trees based on the given content.
+ Insertion in a B-tree follows a structured process similar to searching.
+ The key is always inserted into a leaf node, but if the node is full, we apply splitting
+ and rearranging to maintain the balance of the tree.
+ Step by step breakdown.
+ As per the given content, step one, find the correct position we start at the root and
+ traverse downward, just like in a search operation.
+ To find the appropriate leaf node, where the new key should be inserted, step two, check
+ if the node is full, if the node is not full, insert the key in its correct order.
+ If the node is full, we need to split it before inserting the key.
+ Step 3.
+ Splitting a full node.
+ A full node contains a maximum of M-1 keys, where M is the order of the B-tree.
+ The median key of the node is identified and pushed one level up to maintain balance.
+ The node is then split into two halves, with one half holding smaller keys and the other
+ holding larger keys.
+ Step 4.
+ Adjust the parent node.
+ If the parent node is also full, we continue splitting and pushing median values up.
+ This process may reach the root, leading to the creation of a new root, which increases
+ the height of the B-tree.
+ The image represents the insertion process in a B-tree.
+ It illustrates how new keys are inserted while maintaining the tree's balance by splitting
+ nodes when necessary.
+ Let's analyze the two parts of the image step-by-step.
+ Before insertion of 41.
+ The tree has a root node with 3 keys, 10, 20 and 30.
+ Each key has its own child node, containing sorted values.
+ The current leaf nodes hold values, like 2, 4, 6, 12, 15, 17, 19, extra.
+ The tree is well-structured, maintaining order and balance.
+ After insertion of 41, a new key 41 is inserted into the appropriate leaf node, 32, 35, 41,
+ 53.
+ Since the node becomes full, exceeding the allowed limit in this B-tree, it splits.
+ The median value 41 moves up to the root to maintain balance.
+ As a result, the root, which originally contained 10, 20, 30 now accommodates 10, 20, 30 and
+ 41.
+ The tree remains balanced, ensuring efficient searching and insertion operations.
+ Entering a key from a B-tree is possible.
+ But special care must be taken to ensure that the fundamental characteristics of the tree,
+ such as balance and sorted order, remain intact.
+ Ideally, keys should be removed from leaf nodes whenever possible, as this does not disturb
+ the overall structure of the tree.
+ However, there are situations where keys in internal nodes must be deleted, which may
+ require restructuring.
+ When an internal node key is removed, a suitable replacement key, either a predecessor or successor,
+ is chosen to maintain the correct order.
+ This restructuring process ensures that the tree does not violate the B-tree rules.
+ Let's discuss the deletion process in a B-tree, specifically when deleting a leaf node while
+ maintaining the tree's structural properties.
+ The example illustrates the deletion of the key 135 from the tree.
+ Since 135 is a leaf node, the tree must be adjusted to maintain balance and prevent any
+ violations of the B-tree properties.
+ To handle this, the highest key from the left sibling is moved up to the parent node.
+ In this case, the key 120 from the parent node replaces the deleted key, ensuring the
+ tree remains balanced and properly structured.
+ This method helps in maintaining the required number of keys in each node and prevents
+ underflow in the affected subtree.
+ The diagram further demonstrates how the tree is reorganized after the deletion, showcasing
+ the redistribution of keys.
+ To maintain the correct order and structure of the B-tree, let's discuss the deletion
+ of a leaf node in a B-tree by adjusting with the right sibling.
+ In this example, the key 113 is removed from the tree.
+ To maintain the structural properties of the B-tree, the smallest key from the right sibling
+ is moved up to the parent node.
+ Here, the key 120 from the parent node replaces the deleted key.
+ This method ensures that the minimum number of keys is maintained in each node, preventing
+ an underflow in the affected subtree.
+ By pulling the smallest key from the right sibling, the tree remains balanced while preserving
+ the properties of a B-tree, such as sorted order and hierarchical structure.
+ The diagram further illustrates this adjustment, showing how the tree is reorganized to maintain
+ its proper structure after the deletion.
+ The given content explains the deletion of a leaf node in a B-tree by merging siblings.
+ In this example, the key 412 is deleted from the tree.
+ However, neither the left sibling nor the right sibling has an extra key to replace the
+ deleted key because both siblings maintain the minimum required number of keys in their
+ nodes.
+ To resolve this situation and maintain the balance of the B-tree, a merge operation is
+ performed.
+ The parent node's key 430 is moved down to merge with the remaining keys in the affected
+ subtree.
+ This process reduces the number of keys at the parent level while ensuring that the properties
+ of the B-tree, such as maintaining at least the minimum required number of keys in each
+ node are preserved.
+ The diagram illustrates how the structure of the B-tree is adjusted after the merge,
+ ensuring that the tree remains balanced and follows the required hierarchical order after
+ the deletion.
+ In this topic, you've learned various operations on B-tree like searching, insertion and deletion.
+ Thank you and happy learning.

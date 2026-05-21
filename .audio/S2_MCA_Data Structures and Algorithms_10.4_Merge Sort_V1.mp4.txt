@@ -1,0 +1,90 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department
+ Centre for Distance and Online Education, Manipile University, Japur and your course
+ Instructor for the course, Data Structures and Algoreth.
+ Alexa says, "I keep sorting this long list, but it's taking forever."
+ Priya says, "Have you ever tried breaking it into smaller lists first?"
+ Alexa says, "And then," Priya says, "sort these small ones, merge them back together.
+ It's called merge sort.
+ It's like teamwork for sorting.
+ At the end of this topic, you will be able to explain merge sort.
+ Merge sort is a divide and conquer algorithm that divides the original data into smaller
+ sets, sorts those sets, and then merges them back together.
+ The merge sort algorithm is a classic divide and conquer sorting technique that works by
+ recursively breaking down an input array and then merging it back in a sorted manner.
+ It follows three main steps.
+ Steps of merge sort divide the input array S is divided into two disjoint subsets S1 and
+ S2.
+ The partitioning is done such that both subsets contain approximately N divided by two elements.
+ Recur recursively apply the same process to S1 and S2.
+ The recursion continues until each subset contains only one element, making them trivially
+ sorted.
+ Anchor, merge.
+ Once the subsets are sorted, they are merged back together into a single sorted sequence.
+ The merging process involves comparing elements from S1 and S2, placing them in the correct
+ order.
+ Merge sort follows the divide and conquer approach, systematically breaking down an
+ array into smaller parts before merging them back together in a sorted manner.
+ The process proceeds as follows.
+ Steps divide the array, find the middle index of the array middle is equals to M divided
+ by two.
+ Split the array into two halves, left half from index 1 to middle right half, from middle
+ plus 1 to M recursively sort each half, apply merge sort on the left sub array.
+ Apply merge sort on the right sub array.
+ Continue this process until each part contains only a single element, base case, when M less
+ than or equal to 1.
+ Merge the sorted halves, once both left and right subarrays are sorted, they are merged
+ back into a single sorted array.
+ The merging is performed by comparing elements from both halves and placing them in sorted
+ order.
+ Repeat steps 1 to 3, until the entire array is sorted.
+ The merging process propagates upwards, ensuring that every part of the array is sorted step
+ by step.
+ The merge function, the final step is to call the merge function that combines the two sorted
+ halves into one sorted sequence.
+ The given algorithm follows a recursive approach to implement merge sort.
+ Base condition, the function merge_sort, M is called with an array of length M.
+ If the length of the array is one or less, the array is already sorted, so we return
+ M immediately, finding the middle index, the array is split into two halves by calculating
+ the middle index as middle is equal to length M divided by 2M.
+ This ensures that we divide the array roughly into equal parts.
+ Splitting the array first half, left subarray, elements from index 1 to middle are added to
+ left.
+ Second half, right subarray, elements from index middle to M are added to right.
+ Recursive calls on left and right parts, the function recursively sorts both the left and
+ right subarrays, left is equals to merge_sort, left right is equals to merge_sort, right?
+ This process continues until every subarray contains only a single element.
+ Merging the sorted halves, the merge function combines left and right into a sorted sequence.
+ This ensures that elements are merged in a sorted order.
+ Returning the final sorted array, the final result after merging is stored in result,
+ which is returned as the sorted array.
+ The merge_left_right function is responsible for merging two sorted subarrays into a single
+ sorted array.
+ Initially is the function, the function merge_left_right takes two sorted lists, left and right.
+ I iterate while both lists have elements, the loop continues until either left or right
+ becomes empty.
+ Compare the first elements of both lists, if the first element of left is smaller than
+ or equal to the first element of right.
+ Append the first element of left to result, remove this element from left, left gets rest
+ of left, otherwise, append the first element of right to result, remove this element from
+ right, right gets rest of right.
+ Handling remaining elements, if left still has elements, append them all to result, if
+ right still has elements, append them all to result, return the merge_ sorted list, the
+ fully sorted merged list is returned.
+ Let's discuss the first phase of the merge_sort algorithm, which is the divide phase.
+ The main objective of this phase is to recursively divide the given unsorted array into smaller
+ subarrays until each subarray contains only one element, start with an unsorted array,
+ given array 1433, 27, 10, 35, 1942, 44, divide the array into two equal halves, left subarray,
+ 1433, 27, 10, right subarray, 35, 19, 42, 44, further divide each subarray, left subarray,
+ 1433, and 27, 10, right subarray, 35, 19, and 42, 44, continue dividing until each element
+ is a single unit, 1433, 27, 10, 35, 19, 42, 44, at this stage each subarray contains only
+ one element, which means the division phase is complete.
+ Start with the smallest subarrays, the previously divided subarrays each containing only one
+ element are now combined back into sorted pairs, 14 and 33, becomes 1433, 27, and 10
+ becomes 10, 27, 35, and 19 becomes 19, 35, 40, and 42, and 44 becomes 42, 44, merge the
+ sorted pairs into larger sorted lists.
+ The sorted pairs are now merged into larger sorted subarrays, 1433, and 10, 27 becomes
+ 10, 14, 27, 33, 19, 35, and 42, 44 becomes 19, 35, 42, 45, 4.
+ Final merge, now the two sorted subarrays, 10, 14, 27, 33, and 19, 35, 42, 44 are merged
+ together in sorted order, final sorted array, 10, 14, 19, 27, 33, 35, 42, 44.
+ In this topic, you've learned merge sorting algorithm and their significance.
+ Thank you and happy learning.

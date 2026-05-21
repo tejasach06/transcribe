@@ -1,0 +1,238 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department,
+ Center for Distance and Online Education, Manipal University, Japur and your course instructor
+ for the course Data Structures and Algorithms.
+ Let's consider a scenario where Ravi was working on a school project that required a
+ massive data set, but his laptop kept freezing, he had no space left.
+ His friend handed him a portable hard disk and said, "Use this, it's your external
+ brain."
+ Just like Ravi, computers often need more memory, that's what built in.
+ That's where external storage devices come in, expanding memory capacity and allowing
+ complex algorithms to run efficiently by storing overflow data externally.
+ They support everything from backups to handling big data in algorithmic processing.
+ At the end of this topic, you will be able to categorize external storage devices.
+ The capacity of main memory is limited by two factors, the cost of main memory and the
+ technical problem in developing a large capacity of main memory.
+ Thus, the study of external storage devices are necessary.
+ An external storage device is defined as any device used for storing information or data
+ outside the main memory of a computer.
+ These devices allow data to be stored, retrieved and processed when needed.
+ External storage devices are commonly used for backup, data transfer and additional storage
+ expansion.
+ One of the main advantages of external storage devices is their larger storage capacity compared
+ to main memory RAM.
+ They are also more cost effective for long-term data storage.
+ Unlike volatile main memory, external storage devices retain data permanently even when
+ the system is powered off.
+ Common examples of external storage devices include hard drives, HDDs, solid-state drives,
+ SSDs, USB flash drives, SD cards and cloud storage solutions.
+ These devices play a crucial role in modern computing by ensuring data accessibility, portability
+ and security.
+ External storage devices serve several essential functions in computing.
+ One of their primary uses is for backup and overlay of programs during execution, ensuring
+ that data is preserved and can be restored in case of system failures or crashes.
+ These devices also provide storage for programs, sub-programs and essential data allowing users
+ to manage and access information efficiently.
+ Additionally, external storage devices are widely used for file storage, ensuring that
+ large volumes of information can be kept securely without consuming the computer's primary
+ memory.
+ These functions make external storage a critical component in data management, system performance
+ optimization and overall computing efficiency.
+ Following other types of external storage devices are magnetic tapes, magnetic drums, magnetic
+ discs, magnetic tapes are a type of external storage medium used for data storage and backup.
+ They consist of a thin plastic strip coated with a magnetizable material allowing data
+ to be recorded and retrieved sequentially.
+ These tapes were widely used in earlier computing systems and were common in home computers
+ of the 1980s.
+ There are different types of magnetic tapes including real-to-real tapes, compact audio
+ cassettes, digital audio tapes, DAT and digital linear tapes, DLT.
+ They played a crucial role in storing large volumes of data and were especially useful
+ for system backups in the 1990s.
+ Despite their slower data retrieval speeds compared to modern storage devices, magnetic
+ tapes remain in use for archival storage due to their cost effectiveness and longevity.
+ Magnetic tapes have evolved over time and are now primarily packaged in cartridges and
+ cassettes making them more compact and easier to handle.
+ One of the key advantages of magnetic tape storage is its cost effectiveness when storing
+ large amounts of data compared to discs and other storage solutions.
+ Stapes offer a much lower cost per unit of storage making them ideal for archival and
+ backup purposes.
+ Take tapes were traditionally available in different lengths with 2400 feet and 4800
+ feet being common sizes allowing for varying storage capacities.
+ Modern tape storage solutions use different cartridge formats including QIC quarter-inch
+ cartridge, DAT digital audio tape and X-A-Bite are which provide reliable and long-term
+ storage options.
+ Despite their slower access times, magnetic tapes remain a viable solution for data backup,
+ disaster recovery and long-term archival storage.
+ Magnetic tapes were an early form of data storage that used seven parallel tracks along
+ the length of the tape.
+ Each track stored six-bit characters plus a parity bit ensuring data integrity.
+ The data is written in blocks and inter-block gaps separate these blocks.
+ These gaps are necessary to allow the read/write head to stop and start efficiently without
+ data loss.
+ One drawback of this storage method is that smaller blocks result in more wasted space
+ due to the presence of inter-block gaps.
+ This inefficiency can lead to higher storage costs and longer retrieval times.
+ Additionally, magnetic tape is not suitable for random access meaning that data retrieval
+ must be performed sequentially.
+ This makes it less efficient for applications requiring quick access to specific records,
+ but it remains useful for long-term backups and archival storage where large data sets
+ are written and read in a sequential manner.
+ Magnetic drums were one of the earliest forms of computer memory, initially used as a primary
+ storage device before being replaced by more advanced technologies.
+ Despite this, they continue to be used as auxiliary storage in certain applications.
+ This drums functioned as direct access or random access storage devices meaning data could
+ be retrieved without having to read through previous records sequentially.
+ The drum itself was a cylindrical device with magnetic material coating its outer surface.
+ Tracks were assigned to specific channels around the drum circumference where read/write
+ heads were positioned.
+ Unlike modern hard drives which move their read/write heads to locate data, magnetic drums relied
+ on the drum's rotation to align the desired data with the stationary read/write heads.
+ During write operations, the device's heads would magnetize specific spots on the drum
+ encoding data in a manner similar to early tape storage.
+ Though effective for its time, magnetic drum storage was eventually replaced by hard disk
+ drives, HDDs which offered higher storage capacity, faster access times, and greater
+ efficiency. Unlike disk packs, which could be removed and replaced, magnetic drums were
+ fixed components and could not be physically removed from the system.
+ One of the key advantages of magnetic drums over earlier storage methods such as magnetic
+ tapes was their faster data retrieval.
+ Since data was stored in circular tracks around the drum circumference, multiple read/write
+ heads could access data in parallel, making retrieval more efficient than linear storage
+ methods like tape.
+ Data on a magnetic drum was stored in channels with each channel assigned to a specific portion
+ of the drum's surface.
+ The read/write heads magnetized spots on the drum encoding data similarly to how modern
+ hard drives operate.
+ This concept was similar to the read/write mechanism in magnetic tape units, though drums
+ had the advantage of direct access instead of sequential access.
+ Direct drums were an early form of direct access storage devices that played a crucial
+ role in computing before the widespread adoption of magnetic disks.
+ They stored data on tracks that were organized into sectors, which allowed structured access
+ to information.
+ The read/write operation in a magnetic drum occurred when a specific sector of a track
+ rotated beneath a dedicated read/write head.
+ Unlike modern storage devices that reposition heads to access data, magnetic drums typically
+ featured fixed read/write heads for each track, allowing for nearly instant access when the
+ drum rotated to the correct position.
+ Some versions, however, used a single read/write head which introduced delays due to the need
+ to position the head correctly.
+ A major advantage of multi-head drums was that head positioning time was essentially zero,
+ making them much faster than devices with movable read/write heads.
+ This advantage made magnetic drums an efficient predecessor to modern hard drives, though
+ they were eventually replaced due to advancements in magnetic disk technology, like which offered
+ greater storage capacity and flexibility.
+ Magnetic disks are widely used as secondary storage devices in computer systems.
+ These disks have evolved significantly with increasing data capacities and improved access
+ speeds.
+ Unlike sequential storage mediums like magnetic tapes, magnetic disks allow direct access to
+ data, making them suitable for various applications.
+ The early 8-inch floppy disk was among the first portable storage solutions capable of
+ storing 180 kilobytes of data.
+ Over time, storage capacity is expanded rapidly, with hard disks and floppy disks becoming
+ standard for data storage and retrieval in personal computers and enterprise systems.
+ Magnetic disk file units have also played a critical role in mainframe computing, where
+ they manage large databases and ensure quick access to information.
+ The primary advantage of magnetic disks is their ability to provide random access to
+ data, significantly reducing retrieval times compared to older storage technologies like
+ magnetic drums or tapes.
+ Fixed disks, commonly known as hard drives HDDS, are small sealed storage units that contain
+ one or more magnetic disk platters.
+ These platters rotate at high speeds, allowing for the storage and retrieval of digital data
+ using read/write heads.
+ Like removable disks, fixed disks are permanently installed within a system providing reliable
+ and high capacity storage.
+ Fixed disks are widely used in many computers and personal computers, serving as the primary
+ secondary storage medium for operating systems, software and user data.
+ Due to their sealed design, they are less prone to dust and physical damage compared
+ to earlier removable storage media.
+ Over the years, advancements in fixed disk technology have significantly increased storage
+ capacities, data access speeds and durability, making them an essential component in modern
+ computing.
+ Floppy disks were one of the earliest forms of removable storage media used in computing.
+ They come in several sizes and densities, with the most notable being the 8-inch, 5.25-inch
+ and 3.5-inch floppy disks.
+ The 8-inch floppy disk was the first widely used format for commercial data storage in
+ the early 1970s.
+ It had a limited capacity but was revolutionary in allowing users to store and transfer files
+ conveniently.
+ Over time, it was replaced by the 5.25-inch floppy disk, which was more compact and became
+ the standard in personal computing.
+ Later, the 3.5-inch floppy disk became the dominant choice due to its hard plastic casing,
+ which provided better protection for the magnetic storage medium inside.
+ These disks were commonly used in personal computers and mini-computers for storing documents,
+ software and bootable operating systems.
+ Despite their popularity in the 1980s and 1990s, floppy disks were eventually replaced
+ by more efficient storage solutions such as USB flash drives, CDs and cloud storage.
+ Testing data on disk is essential to ensure efficient storage and retrieval of data.
+ Before data can be stored, a disk must be formatted, which involves dividing it into
+ numbered areas to facilitate easy access.
+ This process enables the operating system to locate and retrieve data effectively.
+ Tracks and Sectors - Tracks A disk surface is divided into concentric
+ rings known as tracks during the formatting process, these tracks serve as storage locations
+ where data is written.
+ The innermost track is assigned the highest consecutive number for indexing purposes.
+ Sectors - Each track is further divided into smaller sections called sectors to optimize
+ storage utilization.
+ A single track can store more than 4,500 bytes of information.
+ Multiple files may occupy an entire track while larger files are distributed across multiple
+ sectors.
+ This structured organization of data on a disk allows for efficient reading and writing
+ operations, reducing retrieval time and ensuring effective use of storage space.
+ Mass storage devices refer to various techniques and hardware used for storing large amounts
+ of data.
+ Unlike memory, which serves as a temporary storage area within a computer, mass storage
+ provides a more permanent solution for data retention.
+ Distinct from memory, memory such as RAM, is used for temporary data storage and is
+ volatile, meaning data is lost when power is turned off.
+ Mass storage devices like hard drives, SSDs and external storage units provide non-volatile
+ data storage ensuring long-term accessibility.
+ At performance factors, mass storage devices are characterized by parameters such as sustainable
+ transfer speed, seek time, cost and capacity.
+ Faster storage devices such as SSDs have lower seek times compared to traditional HDDs, improving
+ data access speeds, challenges with optical storage.
+ General purpose file systems often struggle with slow-seeking optical storage devices
+ like CDs and DVDs.
+ Artificial media requires longer access times compared to magnetic or solid state storage.
+ Use of archive formats in removable media.
+ When storing data on removable storage devices example, USB flash drives, external hard drives,
+ archive formats are sometimes preferred over traditional file systems.
+ These formats enhance portability and ease of streaming while ensuring efficient storage
+ management.
+ Mass storage devices are essential for modern computing, providing solutions for data storage,
+ backup and retrieval across different platforms and applications.
+ Types of mass storage devices.
+ Mass storage devices are used for storing large amounts of data permanently or semi-perminently.
+ Different types of mass storage devices vary in speed, capacity, cost and accessibility.
+ Below are the four primary types, floppy disks and characteristics.
+ These are portable, inexpensive and universal storage devices that were widely used in earlier
+ computing.
+ In limitations.
+ They are relatively slow and have very small storage capacity compared to modern devices.
+ Hard disks, HDDs.
+ Characteristics hard disks offer very fast data access and large storage capacity, making
+ them one of the most commonly used mass storage devices.
+ In limitations, they are more expensive than floppy disks and are also prone to mechanical
+ failures due to moving parts.
+ Optical disks, CDs, DVDs, Blu-ray disks, characteristics, these disks use laser technology for reading
+ and writing data, making them useful for long-term storage and distribution.
+ In limitations, they are slower than hard disks and have limited rewrite cycles before
+ degradation.
+ Tapes, characteristics.
+ Tape drives provide relatively inexpensive storage and offer very large storage capacities,
+ making them a preferred choice for archival and backup storage.
+ Limitations.
+ No random access, data must be accessed sequentially, which makes retrieval slow.
+ Each type of mass storage device has its unique advantages and is suited for different
+ storage requirements, from short-term portability to long-term archival needs.
+ Intermediate storage devices serve as a bridge between main memory RAM and direct access
+ storage devices like hard drives.
+ These devices are being developed to provide an efficient storage solution that balances
+ speed, cost and accessibility.
+ Lower cost than main memory.
+ These devices offer a more affordable storage option compared to primary memory RAM, making
+ them ideal for managing temporary storage needs.
+ Potential for advancement.
+ Charged couple devices, CCDs, are among the technologies showing the greatest potential
+ in electronic disk storage.
+ These devices can store and transfer data efficiently, bridging the gap between volatile
+ and non-volatile memory.
+ In this topic, you've learned to identify external storage device.
+ Thank you and happy learning.

@@ -1,0 +1,116 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department,
+ Center for Distance and Online Education, Manipala University, Jaipur and your course
+ Instructor for the course Data Structures and Algorithm.
+ Ever wondered how files are organized on your computer or how a family tree is mapped out?
+ So behind these hierarchical systems lies a powerful data structure called a tree.
+ In computer science a tree is a non-linear data structure that mimics a branching structure
+ much like a real tree but upside down, starting from a root node and expanding onto the branches
+ that is edges and leaves that is the child nodes.
+ So tree is helped to represent data with a natural hierarchy and are widely used in
+ areas such as file systems, databases, compilers and network routing protocols.
+ Every tree is composed of nodes and the connections between them are known as edges.
+ Key concepts in trees include, terms like parent, child, siblings, leaves, depth, height
+ and subtrees.
+ By the end of this topic you will be able to discuss the structure of a tree, list the
+ properties of tree, define some of the terminologies of tree.
+ A tree is a hierarchical data structure that extends the concept of linked lists to support
+ a structure with multiple relationships.
+ Unlike arrays and linked lists which are linear data structures, a tree organizes data in
+ a hierarchical fashion with one root element from which other elements branch out.
+ Trees are made up of nodes connected by edges with the topmost node being the root of the
+ tree.
+ A tree is a non-linear data structure that organizes elements hierarchically.
+ Coming from a root node, each node in a tree has a set of child nodes and a single parent
+ node except the root node which doesn't have a parent.
+ Trees do not contain any cycles or loops which differentiates them from graphs, another non-linear
+ data structure.
+ An empty tree is one with no nodes, essentially a null structure.
+ Conversely when a tree contains at least one node, the node at the very top is the root
+ that serves as the point of origin for all other nodes.
+ From this root, there can be zero or more subtrees each with a top node that's connected
+ to the root by a path.
+ In a graphical representation, the root is typically drawn at the top with the subtrees
+ branching downward.
+ Look at the tree structure which has nodes labeled from A to K.
+ Node A is the root of the tree as it doesn't have a parent and is at the top of the hierarchy.
+ It has three children nodes B, C and D. B branches out further to three children E and G.
+ Node F has a single child J making F a parent node and J a leaf node because it has no children
+ of its own.
+ Node E and G doesn't have any children making it a leaf node as well.
+ Node C is also a leaf node since it has no children.
+ Node D branches out to two children H and I, H itself has a child K making H a parent
+ node and K a leaf node.
+ Node I is a leaf node with no children.
+ To organize a company's records into a computer database using a tree data structure, you would
+ apply the properties that is root node.
+ You start with a root node that represents the top level of the company.
+ This could be the CEO or the company entity itself directed edges and hierarchy.
+ Each node in the tree represents an entity within the company such as a department, a
+ division or an individual employee.
+ Every node except for the root is connected by a single directed edge from exactly one
+ other node establishing a parent child relationship.
+ Now we'll look at some general terms or terminologies of tree root.
+ This is the top most node of the tree which does not have a parent.
+ In the figure, node A is the root of the tree and is placed at level one parent, a node
+ that has one or more children, nodes A, B, D, F and H are parents in the given tree.
+ For example, node B is the parent of node Z, F and G siblings, nodes that have the same
+ parent, in the figure, nodes E, F and G are siblings because they share the same parent
+ which is node B, leaves or leaf nodes.
+ These are the nodes that do not have any children, they are the end nodes of the tree.
+ In the figure, node C, E, G, I, G and K are leaves, internal nodes, these are nodes that
+ have at least one child which means they connect to other nodes below them.
+ In the figure, nodes B, D, F and H are internal nodes.
+ Note that the root can also be considered an internal node unless it has no children.
+ This is the number of children or subtrees a node has.
+ In the figure, node A has a degree of 3 because it has 3 children, B, C, D.
+ Next comes edge in a tree data structure and edge is a line that connects two nodes representing
+ the relationship between them.
+ In the given figure, the lines connecting nodes A to B, B to E and so forth are edges.
+ Height, the level of a node is defined by initially letting the root be at level 1.
+ Then children are at level L1.
+ The height of a tree is the length of the longest path from the root to a leaf.
+ In the figure, the height is the number of levels from the root A down to the lowest
+ leaf.
+ If we count the levels, we find the height to be 3, forest.
+ A forest is a collection of destroyed trees, which means if you remove the root of a tree,
+ you get a forest of trees, each of which was a subtree of the original tree.
+ If node A is removed from the given figure, we would be left with 3 separate trees with
+ B, C and D as their respective roots, forming a forest.
+ In the list, representation of a tree, each node of the tree is represented as an object
+ or a record with the fixed size.
+ This representation typically contains data field, holds the value or the data that the
+ node represents, one, pointer fields.
+ These can point to the node's children and sometimes its parent, depending on the type
+ of tree and the requirements for traversal.
+ Two, because the size of each node is fixed, it simplifies the process of writing algorithms
+ that manipulate the tree, such as adding or removing nodes, as well as traversing the
+ tree to find or process data.
+ Here's how the list representation of a tree might be conceptualized.
+ The entire tree is represented as a collection of nodes where each node is a separate record.
+ Each node contains a data part and a number of pointers equal to the maximum number of
+ children a node can have.
+ If a node has fewer children than the maximum, some of its pointer fields will be null.
+ The root node's position is fixed often at the beginning of the list.
+ A separate pointer, like root or start, is often used to keep track of the beginning
+ of the tree.
+ This figure describes the representation of a tree data structure.
+ Each node is represented as an element in the list.
+ Each element has a connection to its children through indices or pointers.
+ The root node is at the start of the list, followed by its children and grandchildren
+ in subsequent positions.
+ That is here in level 1, we have three pointers that are pointing to the left center and right
+ subtrees connecting to their respective child or children that is B, C and D.
+ Similarly, from B we have three subtrees E, F and G.
+ So again here we are using a pointer variable which will connect B to E, B to F and B to G.
+ Then two more pointers connect nodes H and I to D, where in turn F is connected to J and
+ K is connected to H.
+ In this topic you have learned, one more way of storing the data in memory is tree.
+ A tree is a hierarchical data structure with a single node at the top known as the root
+ node.
+ From the root branches lead to additional nodes which further branch into more nodes,
+ forming a multilevel structure.
+ The properties and terminologies of trees like root, sibling, leaf, internal nodes, height,
+ etc.
+ List representations of a tree is a method of representing the hierarchical structure
+ in a linear form using a collection of records or objects.
+ Thank you and happy learning.

@@ -1,0 +1,138 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department Center
+ for Distance and Online Education, Manipal University Japur and your course Instructor
+ for the course Data Structures and Algorithm.
+ Have you ever tried searching for a word in a dictionary?
+ You don't start from the first page, you flip through narrowing down your choices based
+ on whether your target word comes earlier or later alphabetically.
+ This efficient approach mirrors the logic behind binary search trees or BST for short.
+ By the end of this topic, you will be able to explain conversion of general tree into
+ binary tree, list some of the representations of binary tree.
+ Let's discuss the process of converting a general tree into a binary tree.
+ A general tree is a hierarchical data structure where nodes can have more than two children
+ whereas a binary tree allows at most two children per node.
+ The transformation process begins by ensuring that the root of the general tree remains
+ the root of the binary tree maintaining the original hierarchy.
+ Next, the first child of the root is identified as the leftmost node in the general tree at
+ the next level.
+ This means that in the binary tree representation, the first child of a node is linked as the
+ left child.
+ Finally, the child parent relationships from the general tree are preserved in the binary
+ tree.
+ Ensuring that all remaining children of a node in the general tree are connected as
+ the right child of their preceding sibling in the binary tree.
+ This transformation is commonly used in tree traversal, hierarchical data representation
+ and efficient searching algorithms.
+ Then, the conversion follows a systematic approach where the first child of each parent
+ node is inserted directly below the parent node in the binary tree.
+ This process ensures that the hierarchical structure of the general tree is maintained
+ while adapting it to the constraints of a binary tree where each node can have at most
+ two children.
+ When there are no more first children left in the current path, the algorithm moves back
+ to the parent node of the last inserted node and identifies the next sibling of that node.
+ This sibling is then inserted as the right child of the previous left sibling in the
+ binary tree.
+ Essentially, this transformation ensures that the first child in the general tree is treated
+ as the left child in the binary tree and the next siblings are connected as right children.
+ Now, let's discuss the final steps in converting a general tree into a binary tree by systematically
+ inserting nodes while maintaining their hierarchical relationships.
+ The process involves first completing the insertion of all sibling nodes at a particular
+ generation level before proceeding further.
+ This ensures that each node's first child is inserted as a left child and any remaining
+ siblings are linked as right children of their preceding sibling in the binary.
+ Once the siblings at a given level are processed, the next step is to move to the leftmost child
+ of the successor generation, meaning the first child of the next level is identified and the
+ process is repeated for its siblings.
+ This recursive approach continues until all siblings at every level are inserted, ensuring
+ a complete transformation of the general tree into a binary tree.
+ The given content explains the implementation of converting a general tree into a binary
+ tree.
+ The figure on the left represents a general tree, where each node can have multiple children,
+ whereas the figure on the right shows its binary tree representation which follows a
+ structured transformation process.
+ The process involves taking the first child of each node and making it the left child in
+ the binary tree.
+ The next sibling of a node in the general tree is linked as the right child in the binary
+ tree.
+ This ensures that the hierarchical structure of the general tree is maintained while adapting
+ it to the binary tree format, where each node can have at most two children.
+ By applying this procedure sequentially the general tree is systematically transformed
+ into a binary tree.
+ The structure of the binary tree ensures that all relationships from the original general
+ tree are preserved while following the binary tree constraints.
+ The given figure explains the sequential representation of a complete binary tree along with its
+ structural properties.
+ The binary tree diagram on the right visually represents a complete binary tree, where each
+ level is completely filled except possibly the last level and nodes are filled from left
+ to right.
+ The corresponding sequential representation of this tree is shown as an array representation
+ of nodes listed in the order they appear in a level order traversal.
+ Understanding the complete binary tree structure.
+ The root node A is positioned at the first level.
+ The second level contains nodes B and C which are the left and right children of A.
+ The third level consists of nodes D, E, F and G, where D and E are children of B, F and
+ G are children of C.
+ This tree maintains the property of a complete binary tree, meaning that all levels are fully
+ filled except the last one, where nodes are placed left to right.
+ Sequential representation in array.
+ The array representation of this binary tree is derived from level order traversal, meaning
+ the root A is stored at index 0, B and C children of A are stored at indices 1 and 2 respectively.
+ D, E, F and G are stored at indices 3, 4, 5 and 6 respectively.
+ Thus the array representation is A, B, C, D, E, F, G, where the parent-child relationships
+ follow the standard index formula.
+ Left child of node at index i to store at 2i plus 1.
+ The given figure illustrates the sequential representation of an incomplete binary tree.
+ An incomplete binary tree is a tree in which not all levels are completely filled or there
+ are gaps in the last level, meaning some nodes are missing from their expected positions.
+ The tree structure on the left and its corresponding sequential representation on the right visually
+ demonstrate this concept.
+ Understanding the incomplete binary tree left side.
+ The root node A has two children B and C.
+ Node B has a left child D, but its right child is missing, creating an incomplete structure.
+ Node C has only one child E and the expected position for C's left child is empty.
+ The missing nodes create gaps in the sequential representation.
+ Sequential representation, right side.
+ The array representation of the incomplete binary follows level order traversal, top to
+ bottom, left to right.
+ The missing nodes result in empty slots in the array representation.
+ The expected sequence should be A, B, C, D, E, where missing boxes represent the empty
+ space due to the missing node.
+ Let's discuss the pre-order sequential representation of a binary tree demonstrating how a tree's
+ nodes can be stored sequentially based on pre-order traversal.
+ Pre-order traversal follows the order, visit the root node, traverse the left subtree, traverse
+ the right subtree.
+ Let's understand the binary left side.
+ The binary tree starts with root node A.
+ Node B is the left child of A and node C is the right child.
+ Nodes D and ER children of B and nodes F belong to C. Further nodes G and H are children
+ of D and I and J are children of F. The pre-order sequence, infofield, lists the nodes as encountered
+ during traversal, A to B to D to G to E to H to C to F to I to J.
+ The infofield contains the pre-order sequence of nodes.
+ The RPTR field, pointer representation maintains relationships between nodes helping to reconstruct
+ the tree.
+ The tag field includes values 1 and 11 where one indicates that a node has at least one
+ child.
+ 11 likely indicates a leaf node, a node with no children.
+ The given figure illustrates the post-order sequential representation of a binary tree,
+ indicating how a tree's nodes can be stored in post-order traversal.
+ Post-order traversal follows the order.
+ Travers the left subtree, traverse the right subtree, visit the root node.
+ Understanding the binary tree, left side of the figure.
+ The tree structure represents a mathematical expression with the root node being multiplication
+ symbol.
+ The left subtree consists of plus symbol which further has children and theta and theta has
+ child B.
+ The right subtree consists of minus symbol which has children C and D.
+ This follows the structure of an expression tree where operations plus minus multiplication
+ symbols are placed as parent nodes and operands A, B, C, D are leaves.
+ Post-order sequential representation.
+ Right side of the figure, the post-field represents the nodes in post-order traversal.
+ A to B to theta to plus to C to D to minus to multiplication symbol.
+ This sequence ensures that all left and right children are processed before their parent
+ node.
+ The degree field represents the number of children each node has.
+ Leaf nodes A, B, C, D have degree 0.
+ Operators theta plus minus symbols have degree 1 or 2, indicating they have 1 or 2 children.
+ The root node multiplication symbol has degree 2, meaning it has 2 subtrees.
+ So in this topic you have learnt conversion of general tree into binary tree, concept
+ of representation of binary tree.
+ Thank you and happy learning.

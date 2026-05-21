@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Transcriber</title>
+    <meta name="description" content="Transcribe videos to text and markdown automatically using Whisper.">
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <main class="container">
+        <header>
+            <h1>Video Transcriber</h1>
+            <p>Convert your video audio into accurate text and markdown in seconds.</p>
+        </header>
+
+        <div class="upload-card" id="uploadCard">
+            <div class="upload-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            </div>
+            <h2>Drag & Drop your video</h2>
+            <p>or click to browse files</p>
+            <input type="file" id="videoFileInput" accept="video/mp4,video/x-m4v,video/*" hidden>
+            <button class="btn btn-primary" onclick="document.getElementById('videoFileInput').click()">Select Video</button>
+        </div>
+
+        <div class="processing-card hidden" id="processingCard">
+            <div class="loader"></div>
+            <h2>Transcribing...</h2>
+            <p id="processingStatus">This may take a few minutes depending on the video length.</p>
+        </div>
+
+        <div class="result-card hidden" id="resultCard">
+            <div class="result-header">
+                <h2>Transcription Complete</h2>
+                <a id="downloadBtn" class="btn btn-success" download>Export Markdown</a>
+            </div>
+            <div class="transcript-container">
+                <p id="transcriptText"></p>
+            </div>
+            <button class="btn btn-outline mt-1rem" onclick="resetApp()">Transcribe Another Video</button>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

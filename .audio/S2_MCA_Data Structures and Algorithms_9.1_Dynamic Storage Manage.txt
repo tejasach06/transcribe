@@ -1,0 +1,109 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department
+ Centre for Distance and Online Education, Manipile University Japur and your course
+ Instructor for the course Data Structures and Algorithm. Imagine planning a party but not
+ knowing how many guests will show up. You could prepare a fixed number but what if more
+ arrive? Do you turn them away or quickly arrange extra sitting? This is exactly the kind of
+ problems we face when they allocate memory. Static allocation is like pre-booking seats
+ while dynamic storage management is the flexible solution that adjusts in real time just like
+ arranging more chairs as guests arrive. By the end of this topic you will be able to
+ describe dynamic storage management, define and explain various practices used in memory
+ management. Memory holds basically programs and their data. All the programs need to manipulate
+ the data in order to complete the task. These data should be stored in the memory for manipulation
+ so these data can be managed in two different ways like static storage management, the dynamic
+ storage management. Let's discuss dynamic storage management and its key aspects based
+ on the given content. When working with data structures in programming, memory allocation
+ plays a crucial role. Primitive and static data structures like integers, real numbers
+ and characters have their sizes explicitly or implicitly defined in declarations. During
+ compilation, memory is allocated for these structures and their sizes remain unchanged
+ throughout the program execution. This is useful for simple applications where memory requirements
+ are predictable. However, in scenarios where memory needs to be allocated dynamically at
+ runtime, variable block storage allocation is required. In languages like C and C++ when
+ an integer variable is declared, the compiler typically assigns a fixed amount of memory,
+ example 2 bytes. This kind of static allocation is manageable for basic applications. To handle
+ more complex memory requirements C++ provides dynamic storage allocation through a separate
+ memory area known as the free pool. This allows programs to allocate and delicate memory as
+ needed making efficient use of system resources. Once the allocated memory is no longer required,
+ it can be returned to the free pool ensuring optimal memory utilization. This approach is
+ especially beneficial in applications where the memory size needed is unpredictable allowing
+ flexibility and efficiency in managing resources. Let's discuss dynamic storage management and
+ its significance. Throughout various sections, the concept of memory management has been crucial
+ in handling storage allocation and de-location. When working with structures that require memory
+ and efficient management system is essential to ensure that storage is allocated as needed
+ and released when no longer in use. This process helps optimize resource utilization and prevents
+ memory wastage. For programmers, dynamic storage management simplifies memory handling making
+ their work easier. Instead of manually assigning and freeing memory for every instance, automated
+ management techniques help streamline these tasks reducing complexity and improving efficiency.
+ Let's discuss memory management and its key aspects. Memory management involves handling
+ free memory efficiently ensuring that storage is allocated and de-located as needed. In the free
+ storage area or free pool, memory is usually maintained as a non-contiguous block. This means
+ that memory locations are not necessarily stored in sequential order but are dynamically managed
+ based on availability. Pointer analysis plays a crucial role in memory management. It is a compiler
+ technique used to determine the potential values of pointers at compile time. This analysis helps
+ in optimizing memory allocation and detecting possible issues like memory leaks or dangling
+ pointers. The information derived from memory management is not only used for representing memory
+ but also plays a role in synthesis ensuring efficient memory utilization. The accuracy and safety of
+ point to information are critical as it determines which memory locations a pointer may reference.
+ A precise pointer analysis results in better performance and prevents errors in memory access.
+ Let's discuss memory management in terms of block storage allocation. Memory allocation
+ in a system generally follows two key approaches. Fixed block storage allocation and variable block
+ storage allocation. Fixed block storage allocation. In this method, memory is divided into fixed size
+ blocks. Each block is pre-allocated and assigned a specific size that does not change during execution.
+ Variable block storage allocation. Unlike fixed allocation, this method dynamically allocates
+ memory blocks based on the actual requirements of a program. It provides flexibility in memory
+ usage allowing efficient allocation for varying memory needs. Let's discuss fixed block storage
+ allocation based on the given content. In fixed block storage allocation, memory is managed using
+ predefined fixed size blocks. A user program interacts with the memory manager using two key
+ functions. Get node and return node pointer. Get node. This function is responsible for
+ allocating memory. It retrieves a free memory block from the avail list, a list of available
+ memory blocks and assigns it to the requesting process. Return node pointer. When a memory block
+ is no longer needed, this function returns it to the avail list making it available for future use.
+ This allocation strategy ensures efficient memory management by maintaining a pool of fixed size
+ memory blocks. However, while it reduces fragmentation and simplifies allocation, it may lead to wasted
+ memory if the allocated block is larger than required. Let's discuss fixed block storage
+ allocation implementation based on the given content. In this implementation, get node is used
+ to allocate a memory block from the available list avail. The procedure follows these steps.
+ Check availability. If avail is null, that is no free memory blocks are available, it prints the
+ memory is insufficient and exits. Allocate memory. If memory is available, the pointer is assigned to
+ avail, which means it takes the first available block and update avail. The avail pointer is
+ then updated to the next available node by setting avail = avail.link. Return memory block. The
+ function returns pointer which holds the allocated memory block. This method ensures efficient memory
+ allocation by maintaining a linked list of available blocks, updating the head of the list each time
+ a block is allocated. It helps in managing memory efficiently while reducing fragmentation.
+ Let's discuss fixed block storage allocation implementation focusing on the return node pointer
+ procedure. This procedure is responsible for returning a previously allocated memory block back to
+ the available list avail so that it can be reused later. The steps are as follows. Initialize pointer.
+ The procedure starts by setting pointer 1 = avail, meaning it takes the head of the available list,
+ covers the list. A while loop runs to iterate through the list until it reaches the last available
+ node, where pointer 1.link is null. Insert the return node. Once the end of the list is reached,
+ the last node's link is updated to point to pointer the node being returned. Terminate the new node.
+ The link of pointer is set to null, ensuring that it marks the end of the list.
+ Sit. The function then exits, successfully adding the return node back to the free list.
+ Let's discuss variable block storage allocation implementation focusing on the get node procedure.
+ This procedure is responsible for allocating a block of memory of variable size dynamically from
+ the available list avail so that it can be reused later. The steps are as follows. Check availability.
+ If avail is null, it means no free memory blocks are available. A message memory is insufficient
+ is printed and the function exits. Initialize pointer. The pointer pointer is set to avail,
+ pointing to the beginning of the free list, covers the list. A while loop iterates through
+ the free list searching for a block that is large enough to accommodate the requested node size.
+ The loop continues as long as pointer.link is not null and the size of the current block
+ pointer.size is smaller than the required node size. Pointer 1 keeps track of the previous block
+ and pointer moves to the next node in the free list. Check for a suitable block.
+ If the loop reaches the end of the list pointer.link is null and no suitable block is found,
+ a message memory request is too large, unable to serve is printed or and the function exits.
+ Otherwise the function updates the link of the previous node.point to one.link equals to pointer.link.
+ To remove the allocated block from the available list, return the allocated block.
+ The function returns the pointer to the calling program, providing the memory block to the user.
+ Let's discuss the return node pointer. Procedure and variable block storage allocation implementation
+ which is responsible for returning a previously allocated memory block back to the free list
+ avail. Steps in the return node pointer procedure. Initialize pointer. The pointer
+ pointer one is set to avail, which points to the first block in the free list. Find the correct
+ position. A while loop is used to traverse the free list to find the correct position to insert
+ the return block pointer. The loop continues while pointer one size is smaller than pointer.size
+ and pointer one.link is not null. Pointer 2 keeps track of the previous node and pointer one moves
+ forward through the free list. Insert the block in the right position. After exiting the loop,
+ if pointer.size is smaller than pointer one.size, the return block pointer is inserted before pointer
+ one. Otherwise the return block is inserted after pointer one. Update the links. The link field of
+ pointer two or pointer one is updated to maintain the correct ordering of free memory blocks.
+ If pointer one is null, meaning the block is inserted at the end pointer.link is set to null.
+ In this topic, you've learned to identify fixed and variable storage allocation and
+ their implementations. Thank you and happy learning!

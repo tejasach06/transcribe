@@ -1,0 +1,89 @@
+ Hello dear learners, I am Dr. Priyanka Mathur from the Computer Applications Department
+ Center for Distance and Online Education, Manipile University, Japur and your course
+ Instructor for the course, Data Structures and Algorithm.
+ Imagine a wardrobe where you keep adding new clothes every week but never throw out the
+ old ones.
+ Eventually, you will run out of space unless you clean it up.
+ When programming, memory is your closet and unused variables are old clothes.
+ Garbage collection ensures there is always space by clearing out unused memory automatically.
+ At the end of this topic, you will be able to describe garbage collection.
+ Garbage collection is the systematic recovery of pooled computer storage that is being used
+ by a program when that program no longer needs the storage.
+ Garbage collection is an automatic memory management feature found in many modern programming
+ languages such as Java and those within the .NET framework.
+ It helps in reclaiming memory occupied by objects that are no longer in use preventing memory
+ leaks and enhancing application efficiency.
+ Languages that implement garbage collection are typically interpreted or executed in a
+ virtual machine such as the Java Virtual Machine JVM.
+ This enables better memory handling without requiring manual delocation, making programming
+ more efficient and error-free.
+ The environment where the code executes is responsible for handling garbage collection, ensuring
+ that memory used by objects that are no longer needed is freed automatically.
+ This helps in optimizing memory utilization and preventing memory leaks.
+ When dealing with non-primitive data types such as objects, buffers and strings, memory
+ is typically allocated in the heap rather than the stack.
+ This allows for dynamic memory allocation where memory is allocated and freed as needed
+ during runtime.
+ However, if garbage collection is manually controlled, human errors may occur leading
+ to bugs such as memory leaks or inefficient memory usage.
+ Automated garbage collection minimizes these issues by managing memory more effectively.
+ The garbage collector GC plays a crucial role in memory management by checking whether objects
+ in the heap memory are still being used by the application.
+ If an object is no longer referenced or needed, it is considered eligible for garbage collection.
+ The GC keeps track of object usage, determining whether an object is actively referenced or
+ can be discarded.
+ This helps in optimizing memory usage and preventing memory leaks.
+ Application routes are key references that the garbage collector uses to track objects.
+ These include global and static object pointers which remain accessible throughout the application's
+ lifecycle.
+ Additionally, CPU registers that contain pointers to objects in the managed heap are also considered
+ application routes.
+ The garbage collector ensures that objects referenced by these routes are not removed
+ prematurely maintaining program stability.
+ The garbage collector GC utilizes a just-in-time JIT, compiler to manage a list of active routes.
+ These routes serve as reference points for objects in the heap.
+ By using the JIT, the GC dynamically tracks which objects are actively used in the program
+ and ensures efficient memory management.
+ The GC assumes that none of the application's route references point to any object in the
+ heap once those objects are no longer needed.
+ This assumption helps the GC determine when to clean up the memory.
+ In essence, the garbage collector is designed to automatically detect and eliminate errors.
+ It does this by identifying pieces of data that are no longer needed or referenced thus
+ freeing up memory and preventing memory leaks.
+ Garbage collection is an automatic memory management technique that helps programmers
+ by eliminating the need for manual memory delegation.
+ This prevents many common programming errors related to memory management such as memory
+ leaks and undefined behavior caused by improper memory handling.
+ By automating memory delegation, garbage collection significantly reduces the occurrence of certain
+ types of bugs that can lead to unpredictable program behavior, categories of bugs, dangling
+ pointer bugs.
+ These occur when a memory block is freed while there are still active pointers referring
+ to it.
+ If a program attempts to use such a pointer, it may lead to unexpected and erroneous behavior
+ as the memory might have been reassigned for a different purpose.
+ This can cause crashes, data corruption or security vulnerabilities.
+ Double free bugs.
+ This type of bug happens when a program tries to free memory that has already been freed.
+ If the program attempts to access memory that has already been returned to the system and
+ possibly reassigned, it can lead to crashes, undefined behavior or security exploits.
+ Additionally, memory leaks occur when a program fails to free memory occupied by unused objects,
+ eventually leading to memory exhaustion over time.
+ Garbage collection helps prevent such issues by automatically reclaiming memory no longer
+ in use.
+ The concept of reachability plays a crucial role in garbage collection and memory management.
+ An object in memory is considered reachable if there exists a reference to it from an
+ active variable or another reachable object.
+ If an object cannot be reached, it means no part of the program can access it and it becomes
+ eligible for garbage collection.
+ Categories of bugs in garbage collection, syntactic garbage.
+ These are objects that cannot be reached by any part of the program.
+ Even though they still occupy memory, the program has no way to access or use them.
+ These objects are considered wasteful as they take up memory space unnecessarily and can
+ lead to memory leaks, semantic garbage.
+ These are objects that are technically reachable but are never actually used by the program.
+ Unlike syntactic garbage, these objects still have active references but are redundant or
+ unnecessary leading to inefficient memory usage.
+ By identifying and eliminating both syntactic and semantic garbage, garbage collection ensures
+ optimal memory utilization and prevents potential memory leaks in programs.
+ In this topic, you've learned the concept of garbage collection.
+ Thank you and happy learning.
