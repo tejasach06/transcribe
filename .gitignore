@@ -9,13 +9,24 @@ __pycache__/
 *$py.class
 *.so
 
+# Runtime data
+data/bin/
+data/*.sqlite3
+data/*.sqlite3-*
+
 # Uploads & Exports
 uploads/
 exports/
 
 # Offline Binaries (ignored for repository size)
 .tools/
+.codex
+graphify-out/
+.agents/
+.audio/
 
 # IDEs
 .vscode/
 .idea/
+AGENTS.md
+security_best_practices_report.md

@@ -1,7 +1,10 @@
 import subprocess
+import threading
 from pathlib import Path
+
 import whisper
 import torch
+
 from app.config import (
     IS_WINDOWS,
     WHISPER_CLI_EXE,
@@ -12,14 +15,13 @@ from app.config import (
 class TranscriberService:
     def __init__(self):
         self.use_cli = IS_WINDOWS and WHISPER_CLI_EXE.exists() and WHISPER_CLI_MODEL.exists()
-        self.model = None
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
+        self._thread_local = threading.local()
+        self._model_load_lock = threading.Lock()
         
         if not self.use_cli:
             print("Initializing standard Python Whisper model...")
-            device = "cuda" if torch.cuda.is_available() else "cpu"
-            print(f"Loading Whisper model (base) on {device}...")
-            self.model = whisper.load_model("base", device=device)
-            print("Whisper model loaded.")
+            print(f"Whisper model will load per worker thread on {self.device}.")
         else:
             print("Initialized offline whisper-cli (GPU enabled) backend.")
 
@@ -56,8 +58,17 @@ class TranscriberService:
         return transcript_text
 
     def _transcribe_python(self, file_path: Path) -> str:
-        result = self.model.transcribe(str(file_path))
+        model = self._get_thread_model()
+        result = model.transcribe(str(file_path))
         return result["text"].strip()
+
+    def _get_thread_model(self):
+        model = getattr(self._thread_local, "model", None)
+        if model is None:
+            with self._model_load_lock:
+                model = whisper.load_model("base", device=self.device)
+            self._thread_local.model = model
+        return model
 
 # Global singleton
 transcriber_service = TranscriberService()

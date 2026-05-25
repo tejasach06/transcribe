@@ -4,39 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video Transcriber</title>
-    <meta name="description" content="Transcribe videos to text and markdown automatically using Whisper.">
+    <meta name="description" content="Queue video transcriptions and download markdown exports.">
     <link rel="stylesheet" href="/static/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="background-effects">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-    </div>
-    
-    <main class="container">
-        <header>
-            <h1>Video Transcriber</h1>
-            <p>Convert your video audio into accurate text and markdown in seconds.</p>
+    <main class="app-shell">
+        <header class="topbar">
+            <div>
+                <h1>Video Transcriber</h1>
+                <p>Queue videos, track progress, and keep markdown exports in history.</p>
+            </div>
+            <div class="settings-panel">
+                <label for="concurrencySelect">Tasks</label>
+                <select id="concurrencySelect" aria-label="Concurrent transcription tasks">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                </select>
+            </div>
         </header>
 
-        <div class="upload-card" id="uploadCard">
-            <div class="upload-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+        <section class="upload-panel" id="uploadCard">
+            <div>
+                <h2>Add videos</h2>
+                <p>Drop files here or select multiple videos. Files are stored first, then queued.</p>
             </div>
-            <h2>Drag & Drop your video</h2>
-            <p>or click to browse files</p>
             <input type="file" id="videoFileInput" accept="video/mp4,video/x-m4v,video/*" multiple hidden>
-            <button class="btn btn-primary" onclick="document.getElementById('videoFileInput').click()">Select Video(s)</button>
-        </div>
+            <button class="btn btn-primary" id="selectVideosBtn" type="button">Select Videos</button>
+        </section>
 
-        <div class="processing-card hidden" id="processingCard">
-            <div class="loader"></div>
-            <h2>Transcribing...</h2>
-            <p id="processingStatus">This may take a few minutes depending on the video length.</p>
-        </div>
+        <section class="toolbar">
+            <div class="tabs" role="tablist" aria-label="Job views">
+                <button class="tab active" data-view="active" type="button">Active Queue</button>
+                <button class="tab" data-view="history" type="button">Previous Jobs</button>
+            </div>
+            <a class="btn btn-success disabled" id="downloadAllBtn" href="/api/jobs/download-all">Download All Markdown</a>
+        </section>
 
-        <div id="resultsContainer"></div>
+        <section class="jobs-section" id="activeSection">
+            <div class="section-heading">
+                <h2>Active Queue</h2>
+                <span id="activeCount">0 jobs</span>
+            </div>
+            <div class="job-list" id="activeJobs"></div>
+            <p class="empty-state" id="activeEmpty">No active transcriptions.</p>
+        </section>
+
+        <section class="jobs-section hidden" id="historySection">
+            <div class="section-heading">
+                <h2>Previous Jobs</h2>
+                <span id="historyCount">0 jobs</span>
+            </div>
+            <div class="job-list" id="historyJobs"></div>
+            <p class="empty-state" id="historyEmpty">No previous jobs yet.</p>
+        </section>
+
+        <div class="toast hidden" id="toast" role="status"></div>
     </main>
 
     <script src="/static/script.js"></script>
